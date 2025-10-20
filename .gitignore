@@ -38,4 +38,36 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
-next-env.d.ts
+
+# editors
+.vscode/
+.idea/
+
+# caches
+.eslintcache
+.turbo
+.vite/
+.cache/
+tmp/
+temp/
+
+# build artifacts
+dist/
+
+# logs
+logs
+*.log
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# OS
+Thumbs.db
+
+# package managers
+.pnpm-store
+
+# Drizzle / PGlite (local artifacts)
+drizzle/*.sqlite
+drizzle/*.db
